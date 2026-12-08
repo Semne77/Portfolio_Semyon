@@ -7,7 +7,9 @@ Welcome to my **Portfolio Repository**! This repository contains a collection of
   ## Highlighted Projects
 
   ### 🛒 [storeItem](https://github.com/Semne77/storeItem)
-  An iPhone app for keeping a separate shopping list for each store. Jot items down in a quick note, send them to a store, and open that store's list when you get there. I built it end to end: a React Native (Expo, TypeScript) mobile app, a Go (Gin) REST API with JWT authentication and SQLite, and a Docker deployment on Railway. Currently in beta on Apple's TestFlight.
+  An iPhone app for keeping a separate shopping list for each store. Write items in a quick note, send them to a store, and open that store's list when you get there. I built it end to end for myself because I sometimes forget what I need to buy, and end up returning to the store. The app helps me to never do that. Currently in beta on Apple's TestFlight.
+
+  **Tech stack:** React Native, Expo and TypeScript for the mobile app; Go (Gin) for the REST API, with JWT authentication and SQLite; deployed with Docker on Railway.
 
   <p>
     <img src="screenshots/storeitem-note.png" alt="storeItem quick note screen" width="200">
